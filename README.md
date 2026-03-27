@@ -25,7 +25,7 @@ I enjoy building complete web applications, working on both frontend and backend
 
 ### Database
 - MySQL *(learning)*
-- PostgreSQL *(learning)*
+- 
 
 ---
 
